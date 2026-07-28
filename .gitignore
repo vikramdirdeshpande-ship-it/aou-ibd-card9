@@ -1,0 +1,27 @@
+# ===== NEVER COMMIT ANY All of Us DATA (Data Use Agreement) =====
+*.csv
+*.tsv
+*.mt/
+*.ht/
+*.vds/
+*.parquet
+*.bgz
+data/
+outputs/
+results/
+*_carriers.csv
+*cohort*.csv
+firth_*.csv
+clinvar_*.csv
+tested_genes.csv
+# any file that could contain counts <20 or participant-level data
+# =================================================================
+
+# real paths (contains project/bucket IDs) — commit the template only
+paths.py
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

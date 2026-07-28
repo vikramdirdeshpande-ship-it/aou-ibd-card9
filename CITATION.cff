@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "CARD9 loss-of-function in IBD — All of Us rare-variant analysis"
+message: "If you use this code, please cite the associated Research Letter."
+authors:
+  - family-names: Deshpande
+    given-names: Vikram
+    affiliation: "Beth Israel Deaconess Medical Center"
+license: MIT
+repository-code: "https://github.com/vikramdirdeshpande-ship-it/aou-ibd-card9"
